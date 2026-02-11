@@ -1,0 +1,21 @@
+paths:
+  resume_path: 'data/resumes'
+  jd_path: 'data/job_description'
+  output_path: 'output'
+
+llm:
+  client: 'genai' # 'openai'
+  openai_model: 'gpt-4o-mini'
+  genai_model: 'gemini-2.5-flash'
+  max_tokens: 500
+
+project:
+  project_name: 'resume_screener'
+  run: 1
+  jd_id: 1
+
+prompt:
+  system: |
+    You are a senior recruitement executive. 
+    Your task is to screen the given resume against the given job description.
+    Always give the output as per the given json schema.
